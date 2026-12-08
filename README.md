@@ -8,7 +8,7 @@ I learn by building real-world projects and turning ideas into practical solutio
 
 <img src="https://readme-typing-svg.herokuapp.com?lines=Python+Developer;Exploring+AI+%26+Machine+Learning;Java+%26+DSA+Learner;Building+Real+World+Projects&center=true&width=500&height=45" />
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github,vscode" />
+
 
 </div>
 
